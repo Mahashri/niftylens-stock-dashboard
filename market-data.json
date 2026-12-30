@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "provider": "Yahoo Finance chart endpoint (unofficial/free; no API key)",
-  "generatedAt": "2026-12-29T23:33:20.995396+05:30",
+  "generatedAt": "2026-12-31T04:30:43.658027+05:30",
   "schedule": "Weekdays 15:50 Asia/Kolkata, after NSE close",
   "counts": {
     "total": 91,
@@ -24,8 +24,8 @@
       "nseSymbol": "APOLLOHOSP",
       "yahooSymbol": "APOLLOHOSP.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "ASHOKLEY": {
       "price": 134.25,
@@ -40,8 +40,8 @@
       "nseSymbol": "ASHOKLEY",
       "yahooSymbol": "ASHOKLEY.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "ARE&M": {
       "price": 685.6,
@@ -56,8 +56,8 @@
       "nseSymbol": "ARE&M",
       "yahooSymbol": "ARE&M.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "ASIANPAINT": {
       "price": 2450.0,
@@ -72,8 +72,8 @@
       "nseSymbol": "ASIANPAINT",
       "yahooSymbol": "ASIANPAINT.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "AXISBANK": {
       "price": 1394.9,
@@ -88,8 +88,8 @@
       "nseSymbol": "AXISBANK",
       "yahooSymbol": "AXISBANK.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "BSE": {
       "price": 4232.7002,
@@ -104,8 +104,8 @@
       "nseSymbol": "BSE",
       "yahooSymbol": "BSE.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "BAJAJ-AUTO": {
       "price": 10437.0,
@@ -120,8 +120,8 @@
       "nseSymbol": "BAJAJ-AUTO",
       "yahooSymbol": "BAJAJ-AUTO.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "BAJFINANCE": {
       "price": 1090.3,
@@ -136,8 +136,8 @@
       "nseSymbol": "BAJFINANCE",
       "yahooSymbol": "BAJFINANCE.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "BAJAJFINSV": {
       "price": 1813.9,
@@ -152,8 +152,8 @@
       "nseSymbol": "BAJAJFINSV",
       "yahooSymbol": "BAJAJFINSV.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "BAJAJHLDNG": {
       "price": 11633.0,
@@ -168,8 +168,8 @@
       "nseSymbol": "BAJAJHLDNG",
       "yahooSymbol": "BAJAJHLDNG.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "CDSL": {
       "price": 1339.5,
@@ -184,8 +184,8 @@
       "nseSymbol": "CDSL",
       "yahooSymbol": "CDSL.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "CHOLAFIN": {
       "price": 1747.4,
@@ -200,8 +200,8 @@
       "nseSymbol": "CHOLAFIN",
       "yahooSymbol": "CHOLAFIN.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "CIPLA": {
       "price": 1513.0,
@@ -216,8 +216,8 @@
       "nseSymbol": "CIPLA",
       "yahooSymbol": "CIPLA.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "DIVISLAB": {
       "price": 13253.0,
@@ -232,8 +232,8 @@
       "nseSymbol": "DIVISLAB",
       "yahooSymbol": "DIVISLAB.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "DRREDDY": {
       "price": 1358.0,
@@ -248,8 +248,8 @@
       "nseSymbol": "DRREDDY",
       "yahooSymbol": "DRREDDY.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "EXIDEIND": {
       "price": 409.2,
@@ -264,8 +264,8 @@
       "nseSymbol": "EXIDEIND",
       "yahooSymbol": "EXIDEIND.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "EICHERMOT": {
       "price": 8400.0,
@@ -280,8 +280,8 @@
       "nseSymbol": "EICHERMOT",
       "yahooSymbol": "EICHERMOT.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "HEROMOTOCO": {
       "price": 5261.0,
@@ -296,8 +296,8 @@
       "nseSymbol": "HEROMOTOCO",
       "yahooSymbol": "HEROMOTOCO.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "HAL": {
       "price": 5452.0,
@@ -312,8 +312,8 @@
       "nseSymbol": "HAL",
       "yahooSymbol": "HAL.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "HCLTECH": {
       "price": 1399.9,
@@ -328,8 +328,8 @@
       "nseSymbol": "HCLTECH",
       "yahooSymbol": "HCLTECH.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "HDFCBANK": {
       "price": 850.75,
@@ -344,8 +344,8 @@
       "nseSymbol": "HDFCBANK",
       "yahooSymbol": "HDFCBANK.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "HDFCAMC": {
       "price": 2671.0,
@@ -360,8 +360,8 @@
       "nseSymbol": "HDFCAMC",
       "yahooSymbol": "HDFCAMC.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "ICICIBANK": {
       "price": 1642.1,
@@ -376,8 +376,8 @@
       "nseSymbol": "ICICIBANK",
       "yahooSymbol": "ICICIBANK.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "ICICIAMC": {
       "price": 2941.6001,
@@ -392,8 +392,8 @@
       "nseSymbol": "ICICIAMC",
       "yahooSymbol": "ICICIAMC.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "ITC": {
       "price": 298.05,
@@ -408,8 +408,8 @@
       "nseSymbol": "ITC",
       "yahooSymbol": "ITC.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "INFY": {
       "price": 1088.5,
@@ -424,8 +424,8 @@
       "nseSymbol": "INFY",
       "yahooSymbol": "INFY.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "KOTAKBANK": {
       "price": 516.0,
@@ -440,8 +440,8 @@
       "nseSymbol": "KOTAKBANK",
       "yahooSymbol": "KOTAKBANK.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "LT": {
       "price": 4187.0,
@@ -456,8 +456,8 @@
       "nseSymbol": "LT",
       "yahooSymbol": "LT.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "MANAPPURAM": {
       "price": 250.25,
@@ -472,8 +472,8 @@
       "nseSymbol": "MANAPPURAM",
       "yahooSymbol": "MANAPPURAM.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "MUTHOOTFIN": {
       "price": 2490.3999,
@@ -488,8 +488,8 @@
       "nseSymbol": "MUTHOOTFIN",
       "yahooSymbol": "MUTHOOTFIN.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "MARUTI": {
       "price": 12963.0,
@@ -504,8 +504,8 @@
       "nseSymbol": "MARUTI",
       "yahooSymbol": "MARUTI.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "M&M": {
       "price": 3457.2,
@@ -520,8 +520,8 @@
       "nseSymbol": "M&M",
       "yahooSymbol": "M&M.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "MAXHEALTH": {
       "price": 1108.9,
@@ -536,8 +536,8 @@
       "nseSymbol": "MAXHEALTH",
       "yahooSymbol": "MAXHEALTH.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "NH": {
       "price": 1918.9,
@@ -552,8 +552,8 @@
       "nseSymbol": "NH",
       "yahooSymbol": "NH.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "NATCOPHARM": {
       "price": 864.4,
@@ -568,8 +568,8 @@
       "nseSymbol": "NATCOPHARM",
       "yahooSymbol": "NATCOPHARM.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "NESTLEIND": {
       "price": 1288.9,
@@ -584,8 +584,8 @@
       "nseSymbol": "NESTLEIND",
       "yahooSymbol": "NESTLEIND.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "NAM-INDIA": {
       "price": 968.0,
@@ -600,13 +600,13 @@
       "nseSymbol": "NAM-INDIA",
       "yahooSymbol": "NAM-INDIA.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "PHARMABEES": {
-      "price": 32.48,
-      "priceDate": "2026-12-29",
-      "priceTimestamp": "2026-12-29T09:15:00+05:30",
+      "price": 32.32,
+      "priceDate": "2026-12-30",
+      "priceTimestamp": "2026-12-30T09:15:00+05:30",
       "currency": "INR",
       "exchange": "NSE",
       "providerSymbol": "PHARMABEES.NS",
@@ -616,8 +616,8 @@
       "nseSymbol": "PHARMABEES",
       "yahooSymbol": "PHARMABEES.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 1
     },
     "SUNPHARMA": {
       "price": 2167.5,
@@ -632,8 +632,8 @@
       "nseSymbol": "SUNPHARMA",
       "yahooSymbol": "SUNPHARMA.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "SHRIRAMFIN": {
       "price": 852.6,
@@ -648,8 +648,8 @@
       "nseSymbol": "SHRIRAMFIN",
       "yahooSymbol": "SHRIRAMFIN.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "SBIN": {
       "price": 1085.1,
@@ -664,8 +664,8 @@
       "nseSymbol": "SBIN",
       "yahooSymbol": "SBIN.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "SOUTHBANK": {
       "price": 47.72,
@@ -680,8 +680,8 @@
       "nseSymbol": "SOUTHBANK",
       "yahooSymbol": "SOUTHBANK.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "KARURVYSYA": {
       "price": 309.5,
@@ -696,8 +696,8 @@
       "nseSymbol": "KARURVYSYA",
       "yahooSymbol": "KARURVYSYA.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "TMB": {
       "price": 690.95,
@@ -712,8 +712,8 @@
       "nseSymbol": "TMB",
       "yahooSymbol": "TMB.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "RELIANCE": {
       "price": 1221.0,
@@ -728,8 +728,8 @@
       "nseSymbol": "RELIANCE",
       "yahooSymbol": "RELIANCE.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "GOLDBEES": {
       "price": 102.52,
@@ -744,8 +744,8 @@
       "nseSymbol": "GOLDBEES",
       "yahooSymbol": "GOLDBEES.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "SILVERBEES": {
       "price": 142.01,
@@ -760,8 +760,8 @@
       "nseSymbol": "SILVERBEES",
       "yahooSymbol": "SILVERBEES.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "TCS": {
       "price": 2470.7,
@@ -776,8 +776,8 @@
       "nseSymbol": "TCS",
       "yahooSymbol": "TCS.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "TMPV": {
       "price": 247.3,
@@ -792,8 +792,8 @@
       "nseSymbol": "TMPV",
       "yahooSymbol": "TMPV.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "TMCV": {
       "price": 392.65,
@@ -808,8 +808,8 @@
       "nseSymbol": "TMCV",
       "yahooSymbol": "TMCV.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "TATASTEEL": {
       "price": 157.95,
@@ -824,8 +824,8 @@
       "nseSymbol": "TATASTEEL",
       "yahooSymbol": "TATASTEEL.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "TATAPOWER": {
       "price": 316.15,
@@ -840,8 +840,8 @@
       "nseSymbol": "TATAPOWER",
       "yahooSymbol": "TATAPOWER.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "TITAN": {
       "price": 4772.0,
@@ -856,8 +856,8 @@
       "nseSymbol": "TITAN",
       "yahooSymbol": "TITAN.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "TVSMOTOR": {
       "price": 4307.6001,
@@ -872,8 +872,8 @@
       "nseSymbol": "TVSMOTOR",
       "yahooSymbol": "TVSMOTOR.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "ULTRACEMCO": {
       "price": 11715.0,
@@ -888,8 +888,8 @@
       "nseSymbol": "ULTRACEMCO",
       "yahooSymbol": "ULTRACEMCO.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "VBL": {
       "price": 417.85,
@@ -904,8 +904,8 @@
       "nseSymbol": "VBL",
       "yahooSymbol": "VBL.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "WIPRO": {
       "price": 183.18,
@@ -920,8 +920,8 @@
       "nseSymbol": "WIPRO",
       "yahooSymbol": "WIPRO.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "WAAREEENER": {
       "price": 1915.5,
@@ -936,8 +936,8 @@
       "nseSymbol": "WAAREEENER",
       "yahooSymbol": "WAAREEENER.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "ZYDUSLIFE": {
       "price": 1307.9,
@@ -952,8 +952,8 @@
       "nseSymbol": "ZYDUSLIFE",
       "yahooSymbol": "ZYDUSLIFE.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "VEDL": {
       "price": 223.0,
@@ -968,8 +968,8 @@
       "nseSymbol": "VEDL",
       "yahooSymbol": "VEDL.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "SAIL": {
       "price": 150.6,
@@ -984,8 +984,8 @@
       "nseSymbol": "SAIL",
       "yahooSymbol": "SAIL.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "COALINDIA": {
       "price": 382.2,
@@ -1000,8 +1000,8 @@
       "nseSymbol": "COALINDIA",
       "yahooSymbol": "COALINDIA.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "BAJAJHFL": {
       "price": 78.52,
@@ -1016,8 +1016,8 @@
       "nseSymbol": "BAJAJHFL",
       "yahooSymbol": "BAJAJHFL.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "BHARTIARTL": {
       "price": 1954.0,
@@ -1032,8 +1032,8 @@
       "nseSymbol": "BHARTIARTL",
       "yahooSymbol": "BHARTIARTL.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "544467": {
       "name": "NSDL",
@@ -1042,7 +1042,7 @@
       "kind": "instrument",
       "price": null,
       "priceDate": null,
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
       "status": "unavailable",
       "source": "Yahoo Finance chart endpoint",
       "warning": "404 Client Error: Not Found for url: https://query1.finance.yahoo.com/v8/finance/chart/NSDL.NS?range=5d&interval=1d&events=div%2Csplits"
@@ -1060,8 +1060,8 @@
       "nseSymbol": "ACC",
       "yahooSymbol": "ACC.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "AMBUJACEM": {
       "price": 327.1,
@@ -1076,8 +1076,8 @@
       "nseSymbol": "AMBUJACEM",
       "yahooSymbol": "AMBUJACEM.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "BEL": {
       "price": 400.0,
@@ -1092,8 +1092,8 @@
       "nseSymbol": "BEL",
       "yahooSymbol": "BEL.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "BOSCHLTD": {
       "price": 2800.0,
@@ -1108,8 +1108,8 @@
       "nseSymbol": "BOSCHLTD",
       "yahooSymbol": "BOSCHLTD.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "SIEMENS": {
       "price": 3791.0,
@@ -1124,8 +1124,8 @@
       "nseSymbol": "SIEMENS",
       "yahooSymbol": "SIEMENS.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "HAVELLS": {
       "price": 1029.7,
@@ -1140,8 +1140,8 @@
       "nseSymbol": "HAVELLS",
       "yahooSymbol": "HAVELLS.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "POLYCAB": {
       "price": 7112.5,
@@ -1156,8 +1156,8 @@
       "nseSymbol": "POLYCAB",
       "yahooSymbol": "POLYCAB.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "JSWSTEEL": {
       "price": 1318.9,
@@ -1172,8 +1172,8 @@
       "nseSymbol": "JSWSTEEL",
       "yahooSymbol": "JSWSTEEL.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "THANGAMAYL": {
       "price": 3460.3,
@@ -1188,8 +1188,8 @@
       "nseSymbol": "THANGAMAYL",
       "yahooSymbol": "THANGAMAYL.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "KALYANKJIL": {
       "price": 726.0,
@@ -1204,8 +1204,8 @@
       "nseSymbol": "KALYANKJIL",
       "yahooSymbol": "KALYANKJIL.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "MCX": {
       "price": 3869.0,
@@ -1220,8 +1220,8 @@
       "nseSymbol": "MCX",
       "yahooSymbol": "MCX.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "POWERGRID": {
       "price": 266.7,
@@ -1236,8 +1236,8 @@
       "nseSymbol": "POWERGRID",
       "yahooSymbol": "POWERGRID.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "PFC": {
       "price": 307.5,
@@ -1252,8 +1252,8 @@
       "nseSymbol": "PFC",
       "yahooSymbol": "PFC.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "RECLTD": {
       "price": 279.5,
@@ -1268,8 +1268,8 @@
       "nseSymbol": "RECLTD",
       "yahooSymbol": "RECLTD.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "MAZDOCK": {
       "price": 1853.5,
@@ -1284,8 +1284,8 @@
       "nseSymbol": "MAZDOCK",
       "yahooSymbol": "MAZDOCK.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "COCHINSHIP": {
       "price": 1051.5,
@@ -1300,8 +1300,8 @@
       "nseSymbol": "COCHINSHIP",
       "yahooSymbol": "COCHINSHIP.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "IRFC": {
       "price": 75.42,
@@ -1316,8 +1316,8 @@
       "nseSymbol": "IRFC",
       "yahooSymbol": "IRFC.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "IRCTC": {
       "price": 426.65,
@@ -1332,8 +1332,8 @@
       "nseSymbol": "IRCTC",
       "yahooSymbol": "IRCTC.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "RVNL": {
       "price": 179.8,
@@ -1348,8 +1348,8 @@
       "nseSymbol": "RVNL",
       "yahooSymbol": "RVNL.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "NIFTYBEES": {
       "price": 287.34,
@@ -1364,8 +1364,8 @@
       "nseSymbol": "NIFTYBEES",
       "yahooSymbol": "NIFTYBEES.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "BANKBEES": {
       "price": 649.24,
@@ -1380,8 +1380,8 @@
       "nseSymbol": "BANKBEES",
       "yahooSymbol": "BANKBEES.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "JUNIORBEES": {
       "price": 772.31,
@@ -1396,8 +1396,8 @@
       "nseSymbol": "JUNIORBEES",
       "yahooSymbol": "JUNIORBEES.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "ITBEES": {
       "price": 35.13,
@@ -1412,13 +1412,13 @@
       "nseSymbol": "ITBEES",
       "yahooSymbol": "ITBEES.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "HEALTHIETF": {
-      "price": 196.27,
-      "priceDate": "2026-12-29",
-      "priceTimestamp": "2026-12-29T09:15:00+05:30",
+      "price": 195.52,
+      "priceDate": "2026-12-30",
+      "priceTimestamp": "2026-12-30T09:15:00+05:30",
       "currency": "INR",
       "exchange": "NSE",
       "providerSymbol": "HEALTHIETF.NS",
@@ -1428,8 +1428,8 @@
       "nseSymbol": "HEALTHIETF",
       "yahooSymbol": "HEALTHIETF.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 1
     },
     "MODEFENCE": {
       "price": 104.81,
@@ -1444,8 +1444,8 @@
       "nseSymbol": "MODEFENCE",
       "yahooSymbol": "MODEFENCE.NS",
       "kind": "instrument",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     },
     "NIFTY 50": {
       "price": 25274.8496,
@@ -1460,8 +1460,8 @@
       "nseSymbol": "NIFTY 50",
       "yahooSymbol": "^NSEI",
       "kind": "benchmark",
-      "updatedAt": "2026-12-29T23:33:20.995396+05:30",
-      "ageCalendarDays": 0
+      "updatedAt": "2026-12-31T04:30:43.658027+05:30",
+      "ageCalendarDays": 2
     }
   }
 }
